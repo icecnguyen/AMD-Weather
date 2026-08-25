@@ -1,0 +1,49 @@
+# Build artifacts
+/build
+/*/build
+*.apk
+*.aar
+*.bundle
+
+# Android Studio / IntelliJ IDEA
+*.iml
+.idea/caches
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/modules/
+.idea/shelf/
+.idea/gradle.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/misc.xml
+.idea/deploymentTargetSelector.xml
+*.iws
+/captures
+
+# Gradle
+.gradle/
+build/
+
+# Local configuration (chứa đường dẫn SDK, không nên đưa lên)
+local.properties
+
+# Log Files
+*.log
+
+# External native build artifacts
+.externalNativeBuild
+.cxx
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Signing files (Bảo mật: Không bao giờ đưa key ký app lên GitHub)
+*.jks
+*.keystore
+
+# Secrets (Nếu bạn có dùng file riêng để lưu API Key)
+secrets.properties
